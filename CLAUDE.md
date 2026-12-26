@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Overview
 
-`ilc-provider` is a Faker provider that generates fake instances of the `ilc-models` data models (players, teams, matches, leagues, etc.). Python >=3.12, managed with `uv`, built with hatchling. The project aims to keep 100% test coverage (see the coverage badge in the README).
+`ilc-provider` is a Faker provider that generates fake instances of the `ilc-models` data models (players, teams, matches, leagues, etc.). Python >=3.13, managed with `uv`, built with hatchling. The project aims to keep 100% test coverage (see the coverage badge in the README).
 
 ## Commands
 
@@ -14,7 +14,7 @@ Tasks are defined in the `justfile`:
 - `uv run pytest tests/test_provider.py::test_name` — run a single test
 - `just cov` — tests with coverage, then regenerates the coverage badge
 - `just check` — `ruff check --fix`, `ruff format`, and `ty check` (via `uvx`)
-- `just tox` — test matrix across Python 3.12–3.15 plus lowest/highest dependency resolutions
+- `just tox` — test matrix across Python 3.13–3.15 plus lowest/highest dependency resolutions
 - `just docs` — build Sphinx docs (warnings are errors) into `docs/build/html`
 - `just bump` — bump patch version with bumpver. The version lives in `pyproject.toml`, `README.md` badge, `src/ilc_provider/__init__.py` (`__version__`) and `docs/source/conf.py`; bumpver keeps them in sync, so don't edit them by hand.
 - `just upgrade` — upgrades the lockfile, re-exports `docs/requirements.txt` (used by Read the Docs) and runs `tox`

@@ -1,5 +1,11 @@
 # Changelog
 
+## [Unreleased]
+
+### Removed
+
+- Drop support for Python 3.12
+
 ## [0.2.1] - 2026-11-27
 
 ### Added
